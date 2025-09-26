@@ -1,0 +1,25 @@
+@import '../styles/_variables.scss';
+
+.NavBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    background-color: hsl(241, 76%, 62%);
+    margin:20px;
+    min-height: 50px;
+    border-radius: 5px;
+    font-size: 15px;    
+    text-decoration: none;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, box-shadow 0.3s;
+    font-weight: 900;
+    cursor: pointer;
+    &:hover {
+        background-color: $background-color;
+        border-radius: 5px;
+        
+    }
+
+}

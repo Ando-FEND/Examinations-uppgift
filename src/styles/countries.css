@@ -1,0 +1,55 @@
+.country-flag {
+  width: 100px;
+  height: 60px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  vertical-align: middle;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.country-name {
+  text-align: center;
+  word-break: break-word;
+  max-width: 100px;
+  font-weight: 900;
+  margin: 0;
+  display: block;
+}
+
+.homecard--country {
+  width: 180px;
+  height: 167px;
+}
+
+.react-select__control {
+  color: black;
+  width: 300px;
+}
+
+.react-select__menu {
+  color: black;
+  width: 300px;
+}
+
+.home-card.homecard--region .region-select-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.subtext {
+  margin: 0;
+}
+
+.h2 {
+  margin: 0;
+}/*# sourceMappingURL=countries.css.map */
